@@ -1,0 +1,5 @@
+blank_issues_enabled: false
+contact_links:
+  - name: RayDrop Releases
+    url: https://github.com/RayAstra/RayDrop/releases
+    about: Download official RayDrop builds and read release notes.
