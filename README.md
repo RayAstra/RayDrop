@@ -2,37 +2,24 @@
 
 **Share freely. Stay connected.**
 
-RayDrop is a cross-platform file-sharing application designed to make transferring files between devices simple and convenient.
+RayDrop is a cross-platform application for sharing files between supported devices.
 
-With support for Android and Windows, RayDrop brings wireless file transfers, remote file browsing and media streaming together in one application.
-
-No advertisements. No mandatory cloud storage. Just a straightforward way to connect your devices.
+The first public release brings the existing RayDrop website experience to dedicated Android and Windows applications.
 
 ## Downloads
 
-Get the latest official RayDrop release for your device.
+Download the latest available build from [GitHub Releases](https://github.com/RayAstra/RayDrop/releases/latest).
 
-| Platform | Download |
+| Platform | Package |
 |---|---|
-| Android | [Download APK](../../releases/latest) |
-| Windows | [Download Windows App](../../releases/latest) |
+| Android | APK |
+| Windows | EXE installer |
 
-For previous versions and detailed release information, visit [GitHub Releases](../../releases).
+For version-specific downloads and release notes, see [All Releases](https://github.com/RayAstra/RayDrop/releases).
 
-## Features
+## Platforms
 
-- **Cross-platform sharing** — Transfer files between Android and Windows.
-- **Android-to-Android sharing** — Share files directly between Android devices.
-- **Wireless transfers** — Transfer files over your local network.
-- **Remote file browsing** — Browse and access files on connected devices.
-- **Media streaming** — Access supported media from connected devices.
-- **Device pairing** — Connect devices using QR-based pairing.
-- **Trusted devices** — Manage devices you have connected to RayDrop.
-- **Ad-free experience** — No advertisements interrupting your workflow.
-
-## Supported Platforms
-
-| Platform | Availability |
+| Platform | Status |
 |---|---|
 | Android | Available |
 | Windows | Available |
@@ -40,72 +27,54 @@ For previous versions and detailed release information, visit [GitHub Releases](
 | macOS | Planned |
 | Linux | Planned |
 
-Platform availability is subject to the release notes of each version.
+Availability can change between releases. Check the release notes before installing.
 
 ## Installation
 
 ### Android
 
-1. Download the latest Android APK from [GitHub Releases](../../releases/latest).
-2. Open the downloaded APK on your Android device.
-3. Follow Android's installation instructions.
-4. Launch RayDrop and connect your devices.
+1. Open the [latest release](https://github.com/RayAstra/RayDrop/releases/latest).
+2. Download the Android APK.
+3. Open the downloaded file and follow Android's installation prompts.
 
 ### Windows
 
-1. Download the latest Windows installer from [GitHub Releases](../../releases/latest).
-2. Run the installer.
-3. Follow the installation instructions.
-4. Launch RayDrop.
+1. Open the [latest release](https://github.com/RayAstra/RayDrop/releases/latest).
+2. Download the Windows installer.
+3. Run the installer and follow its prompts.
 
-Only download RayDrop from its official distribution channels.
+Only download application packages from the official RayDrop release page.
 
-## Release Updates
+## Release notes
 
-RayDrop releases are published through GitHub Releases.
+Every published version should include its version number, supported platforms, changes and known limitations.
 
-Each release includes the available application packages, version information and corresponding release notes.
-
-Check the [Releases](../../releases) page for the latest updates.
+See [CHANGELOG.md](CHANGELOG.md) for the project's release history and [GitHub Releases](https://github.com/RayAstra/RayDrop/releases) for downloadable builds.
 
 ## Roadmap
-
-RayDrop is continuously evolving.
 
 Planned development includes:
 
 - Windows-to-Windows file transfers.
-- iOS-to-Android sharing.
+- iOS-to-Android file transfers.
 - macOS and Linux support.
-- Advanced file management.
-- Personal cloud-storage integrations.
+- Expanded file-management capabilities.
+- Cloud Connect integrations using users' own supported storage accounts.
 
-Features and release timelines may change during development.
+The roadmap is subject to change. A planned feature should not be considered available until it appears in a published release.
 
-## Support & Feedback
+## Feedback and support
 
-Found an issue or have a suggestion?
+Found a problem or have a suggestion? Use the repository's [Issues](https://github.com/RayAstra/RayDrop/issues) section.
 
-Use the repository's [Issues](../../issues) section to report bugs and share feedback.
+When reporting a bug, include the RayDrop version, platform, operating-system version and clear steps to reproduce the issue. Do not post passwords, private files, API keys, tokens or other sensitive information.
 
-When reporting an issue, include:
-- RayDrop version.
-- Device and operating system.
-- Steps to reproduce the issue.
-- Relevant screenshots or error messages, if available.
+## Project and licensing
 
-Please do not include passwords, private files, API keys or other sensitive information.
+RayDrop is proprietary software. This repository is used for official application distribution and project information; it does not contain the application's source code.
 
-## Important Notice
-
-RayDrop is proprietary software.
-
-This repository is intended for official application distribution and release information. The application source code is not included, and no permission to copy, modify, redistribute or commercially exploit the software is granted by this repository.
-
-All rights are reserved by the respective copyright holder.
+See [LICENSE-NOTICE.md](LICENSE-NOTICE.md) for the proprietary software notice. No open-source licence is granted.
 
 ---
 
-**RayDrop**
-
-Share freely. Stay connected.
+**RayDrop** — Share freely. Stay connected.
